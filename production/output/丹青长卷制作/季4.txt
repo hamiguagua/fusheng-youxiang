@@ -1,0 +1,27 @@
+280 z night 车|_ 0 % 1 + 2 3 ? 4 5|最后亮起的那块牌，照不见她了。|2“就买一件。”/4“再拿一个。”|0ring 1chime 3gear 5wood 6paper 8gear 9wind
+281 h street 旗|. 0 % 1 2 + 3 4 ? 5|等他赶到，风又改了主意。|1“在那边！”/5“到了。”|0wind 1step 3run 4wind 6wood 7wind 9run
+282 h clock 钟|_ 0 :fh 1 2 ? 3 4 + 5|一间小铺，十种时间。|2“先别拆。”/5“听见了吗？”|1tick 3gear 4tick 6tick 7tick 9bell
+290 z room 吊牌|. 0 ? 1 2 door/3 ! 4 5 6|那一小截线，留到了出门前。|2“剪了吧。”|0paper 1cloth 3lock 4cloth 5door 7paper 8lock 9step
+291 h stage 锹|_ 0 +f 1 ? 2 3 4 5 6|金子没见着，锹倒卖光了。|2“跟我走。”/4“矿在哪儿？”|1bell 3wood 5gear 6step 7paper 8chime 9door
+292 z +room 巾|_ 0 = 1 2 3 +r 4 :zr 5|一只停在领口，一只落在袖子上。|2“还穿得下。”/6“这儿也来一只？”|0bird 1cloth 3pen 4cloth 5bird 7cloth 9wind
+300 z store 日历|_ .车 0 ? 1 2 3 - 4 5|周六和周日，中间漏进来一阵风。|3“明天付，行吗？”|0step 2chime 4paper 5flash 6wind 8paper 9wind
+301 h -room 票|. 0 1 + 2 3 ? 4 5 6|散场后，车站还亮着灯。|3“回来了。”/6“最后一次。”|0gear 1gear 2wood 4chime 5paper 7paper 8tick 9bell
+302 z train 票|_ 0 1 + 2 =h 3 4 5 6|一扇朝山，一扇朝海。|1“靠窗。”/5“我也要靠窗的。”|1bell 2paper 4step 6wind 7wave 8bird 9gear
+310 z stage 光|rain/0 1 2 3 4 5 6 7 8 9|最后一盏灯，照在她回头的那一刻。||0wave 1bell 2chime 3paper 4wood 5paper:0.32+heart:0.84 6cloth 7door 8step 9wood
+311 h newyear 名片|_ 0 + 1 2 3 ? 4 5 6|他数了一下，肩上的手少了三只。|1“自己人。”/2“下次我来。”/6“你在哪儿高就？”|1cup 3cloth 4cloth 5paper 7cloth 8step 9wind
+312 z stage 光|0 1 2 3 4 5 6 + 7 8|她走到门口，低头又看了一眼。||0step 1bell 2chime 3cloth 4gear 5wind 6bird 8chime 9wind
+320 z street 绳|_ 0 1 ! 2 3 4 = 5 6|隔街的灯，一盏接着一盏。|1“这边！”/3“再使点劲。”|0step 1run 2cloth 4gear 5gear 6lock 8heart 9wind
+321 h newyear 杯|_ 0 :hj 1 2 3 4 ? 5 6|那晚的杯沿，低过了桌面。|2“我敬您。”/7“您先。”|1cup 3cup 4cup 5cloth 6wood 8cup 9drop
+322 h river 绳|_ 0 1 ? 2 3 4 +r 5 6|两截绳子，原来够到河心。|1“等一下。”/3“有人吗？”/7“拉！”|1wave 2cloth 4water 5cloth 6wood 8wave 9bird
+330 z street 纸|_ 0 ? 1 2 % 3 4 ! 5|她想找回昨天扔下的那一张。|2“就一张。”|1step 3paper 4wind 6paper 7boom 9paper
+331 h night 手机|. 0 1 ! 2 3 4 ? 5 6|少掉的那几秒，没有人转发。|2“你看。”/7“再往前一点。”|1ring 2lock 4ring 5heart 6wind 8cloth 9ring
+332 z +street 画|_ 0 1 ? 2 3 4 :zr 5 6|画的背面，沾了一点泥。|3“摔疼了吗？”/7“还差一张。”|0step 1drop 2paper 4lock 5cloth 6paper 8paper 9wind
+340 z office 盆栽|_ . 0 + 1 =f 2 3 4 5|窗边那一枝，又探了出来。|3“长得真快。”/5“明天考核。”|1water 2bird 4leaf 6lock 7lock 8wind 9leaf
+341 h lift 吊牌|_ 0 .纸工资条 = 1 2 3 4 - 5|电梯里，第一次多了一个数。|1“到几层？”|0bell 1paper 4cloth 5ring 6gear 7bell 9lock
+342 z newyear 茶|_ 0 1 + 2 3 4 5 + 6|转盘又走了半圈。|2“来一点？”/3“今天不喝。”/8“好香。”|1cup 2water 4cloth 5gear 6cup 7water 9wind
+350 z newyear 杯|_ 0 1 = 2 3 4 ! 5 6|桌上最后动的，是一滴酒。|2“给她满上。”/3“今天不喝。”|1cup 2water 4cloth 5wood 6heart 8water 9tick
+351 h office 狼|_ 0 1 2 3 4 house/5 house/6 house/- house/7|回到家，他试了好几次。|1“大声点！”/6“我回来……”|1wood 2step 3boom 4heart 5boom 6door 7cloth 9tick
+352 h bright 杯|_ 0 1 :hj 2 3 4 5 + 6|两杯水，在同一个高度。|2“白水就行。”/3“我也一样。”/8“敬今天。”|1cup 2water 4cloth 5cup 6cup 7water 9bird
+360 z office 手机|_ 0 % night/1 2 3 4 ? 5 6|那一个点，原来住着这么多人。|3“睡了吗？”|1step 3wind 4ring 5lock 6ring 8tick 9wind
+361 h office 螺钉|_ 0 1 = 2 3 4 5 ? 6|抽屉深处，还有一个空格。|2“我回来了。”/8“这是我的？”|1step 2lock 4wood 5gear 6gear 7tick 9lock
+362 z +street 球|_ 0 + 1 2 3 4 5 6 7|整条街，都有自己的拍子。|2“明天见。”|0bell 1step 3ring 4wood 5drop 6gear 7cup 8wood 9bird

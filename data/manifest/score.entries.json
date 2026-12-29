@@ -1,0 +1,58 @@
+{
+  "production/output/光·绢影试片/制作/music-55s-8eac1744e905.wav": {
+    "sha256": "c1f7b8bb389290055cfd222d54fddf0e4c6b649c9e3ae55a5f19e1b95905ac40",
+    "size": 10560044
+  },
+  "production/output/光·绢影试片/制作/声场.wav": {
+    "sha256": "7b7693ce18f51016667d50075586115aeb92417f31d7bdd735c8172606a6b10d",
+    "size": 15840044
+  },
+  "production/output/第一季/制作/声音/music-56s-53241bd87021.wav": {
+    "sha256": "fe1ee3d28c268b5db400f913ce20eead49263b98cf762c0d922b646f35be2e52",
+    "size": 10752044
+  },
+  "production/output/第一季/制作/声音/music-64s-9fd113ee32a5.wav": {
+    "sha256": "a9e4fbbdfd9a070715f118d09ec056a1d3596f7271c37ae0a582c9e9a7c34596",
+    "size": 12288044
+  },
+  "production/output/第一季/制作/声音/music-72s-99c4e45b32e3.wav": {
+    "sha256": "2bfaec87310704b8fa8d0e378529363a4682de9822bbef80cc665e8551e3b333",
+    "size": 13824044
+  },
+  "production/output/音乐/浮生有相/制作文件/music-18s-e92725c6c560.wav": {
+    "sha256": "6cfe2b750f814722d0ca36b57f3e999210f113438a67edd7cd4328f7b2551030",
+    "size": 3456044
+  },
+  "production/output/音乐/浮生有相/制作文件/music-80s-1a46aa4921b9.wav": {
+    "sha256": "b6dbd088ef9abbee126006218812c2176a6ff027b59cd49fb2600a5b4e23d3f5",
+    "size": 15360044
+  },
+  "production/output/音乐/浮生有相/制作文件/music-80s-27c295f71eb1.wav": {
+    "sha256": "23c2d50311e94f67e9adb430bc301c26f98431399a71bd3d7c518872bebe549b",
+    "size": 15360044
+  },
+  "production/output/音乐/浮生有相/制作文件/music-80s-eee418336fbb.wav": {
+    "sha256": "8ef70f5e58f3ceaf9da1ff3711860fb40d9b6f53d009f2734effbb83f28b2dcf",
+    "size": 15360044
+  },
+  "production/output/音乐/浮生有相/浮生有相-同步歌词试听.html": {
+    "sha256": "c25f22a09eeced6370143b001d919a3bb7a6c42734745541a0453aff64c6927c",
+    "size": 15728548
+  },
+  "production/output/音乐/浮生有相/浮生有相-完整双人歌词.txt": {
+    "sha256": "668eb294a5ad38f3ea2c30f4544d0bce1ebed4c9046b0941d34f5233e243800b",
+    "size": 1370
+  },
+  "production/output/音乐/浮生有相/浮生有相-总主题曲·纯音乐版.lrc": {
+    "sha256": "6ddd858ede80cd1b4e11c62b92bb9326d826657cc530db4272d30f501743092c",
+    "size": 1870
+  },
+  "production/output/音乐/浮生有相/浮生有相-总主题曲·纯音乐版.mp3": {
+    "sha256": "575e4301baeefdc3c9dc173427f1c0d1df617b83e740a2efc54c5ab1044a2777",
+    "size": 8408403
+  },
+  "production/output/音乐/浮生有相/浮生有相-总主题曲·纯音乐版.wav": {
+    "sha256": "07026e059157f13af890f987ef4126eb72bdf678374005e0e185caf3305c1e7c",
+    "size": 46080044
+  }
+}

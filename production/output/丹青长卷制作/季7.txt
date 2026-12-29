@@ -1,0 +1,27 @@
+550 z desk 日历|_ 0 .票 1 2 ! 3 4 5 6|圈起来的日子，隔着几张纸都看得见。|1“这个周末。”/4“下个月吧。”|0tick 1pen 2paper 3ring 4paper 6pen 7paper 8paper 9wind
+551 h lift 工牌|_ 0 * 1 2 % 3 4 ? 5|他在门口，碰上了自己的脚印。|1“早。”/3“再试一次。”|0bell 1step 2cloth 3lock 4gear 5step 6gear 7lock 9door
+552 z +desk 票|_ 0 1 ? 2 3 % train/4 train/+ train/5|刚划掉那三个字，车就来了。|1“明天吗？”/3“现在。”|1pen 2ring 4pen 5paper 6run 7bell 9wind
+560 z courtyard 素宅|_ 0 1 2 ? bed/3 bed/4 bed/5 bed/! bed/6|檐下的灯，还差一个灯泡。|1“扎了三进院子。”/4“屋里怎么黑着？”|0wind 1paper 2bell 3paper 5door 6lock 7lock 9wind
+561 h desk 名片|_ 0 1 + 2 3 4 ? 5 6|他把名字念了一遍。|1“怎么称呼？”/3“我是……”/7“梁衡。”|1paper 2wood 4pen 5pen 6pen 8cloth 9wind
+562 h +clock 工具箱|_ 0 * 1 ? 2 3 + 4 5|点名的时候，他叫了声老师。|2“今天我来讲。”/4“您怎么来了？”/7“坐前排吧。”|1lock 2cloth 3step 5bird 6bell 8gear 9tick
+570 z room 课桌|_ 0 1 2 ? 3 4 5 6 7|那盏台灯，听话地熄了。|2“路上小心。”/4“别熬太晚。”/7“早点睡。”|0door 1step 2door 3cup 5step 6door 8lock 9wind
+571 h rain 手机|_ .纸借条 0 1 2 + 3 ? 4 5|直到挂断，他都没说出那两个字。|2“老同学？”/4“二十年啦。”/5“你还记得？”/7“我……”/9“改天聊。”|1paper 2heart 3ring 4wind 6water 8cloth 9lock
+572 z +room 画架|_ 0 1 ? 2 3 4 +r 5 6|她把房里最好的光，留给了第一位客人。|1“空了啊。”/3“试试这儿。”/7“我坐哪儿？”|1step 2door 4wood 5wood 6pen 8bird 9pen
+580 z desk 画|_ 0 1 + 2 3 4 5 ? 6|她放大到最后，只看见了一格蓝。|1“要几只？”/3“一千。”/8“第一笔呢？”|1gear 2ring 4gear 5gear 6lock 7wind 9pen
+581 h house 录音机|_ 0 1 + 2 3 ? 4 5 6|他记得每一通电话的长短。|2“晚安。”/4“晚安。”/6“那时候我在哪儿？”/8“晚安。”|1gear 2ring 4ring 5paper 7ring 8wind 9tick
+582 z +office 日历|_ 0 1 2 = 3 4 ? 5 6|多出来的那一天，谁也没定闹钟。|2“还要守着吗？”/4“完了。”/7“那明天呢？”|0bell 1gear 2gear 3lock 5step 6paper 8chime 9bird
+590 z city 树|_ 0 1 2 ! 3 4 5 6 7|风经过路口，没带走一片叶子。|1“最后一棵。”/5“开屏。”|0leaf 1wood 2wood 3boom 5gear 6bell 7wind 8wind 9tick
+591 h desk 志愿|_ 0 @ 1 2 ? 3 4 5 6|那句话，他从小就会背。|1“我想学……”/3“听我的。”/5“这句话……”/7“听我的。”|1paper 3wood 4tick 6wind 7wood 8heart 9pen
+592 z bright 录音机|_ 0 *照片 1 2 + 3 4 5 6|那一小段安静，也录了进去。|3“门前一树……”/5“娘，你又忘啦。”/8“门前一树梨花白。”|1gear 2paper 3wind 4bird 6cloth 7leaf 8chime 9bird
+600 z room 碗|_ 0 1 + 2 3 4 5 ! 6|每一晚，第三缕热气都往左拐。|1“娘，吃过没？”/3“刚盛的。”/6“刚盛的。”/9“刚盛的。”|1ring 2cup 4tick 5ring 6cup 7tick 9ring
+601 h clock 旧表|_ * 0 1 2 ? 3 4 ~ 5|表里，藏着家里的两个生日。|2“怎么打不开？”/5“原来在这儿。”|0tick 1cloth 2gear 3lock 4tick 6wind 7heart 9tick
+602 z bright 椅|_ 0 1 ? 2 3 4 5 +a 6|有一扇窗口，今天朝里开。|1“点哪里？”/3“您坐。”/8“我慢慢说。”|1ring 2step 4wood 5cloth 6paper 7pen 9bird
+610 z flat 体检单|_ 0 * 1 2 3 ! 4 5 6|她把纸翻了个面，字还在。|1“等配件。”/3“多久？”|1gear 2paper 3bell 4step 5paper 7gear 8heart 9tick
+611 h clock 钟|_ 0 1 2 + 3 4 5 ? 6|只有一只，还记得旧铃声。|2“全都准了。”/5“还有我这只。”/8“想听哪一声？”|0tick 1gear 2chime 3tick 5wood 6gear 7lock 9bell
+612 h river 旧表|_ 0 1 ? 2 3 4 5 + 6|过了那座桥，脚步才齐了。|1“到哪儿？”/3“走到想回家。”/8“再走一段。”|0wave 1step 2ring 4step 5cloth 6water 7step 9bird
+620 z shelf 存折|_ 0 1 + 2 3 4 ? 5 6|她用最后一页，夹住那一串数字。|1“又涨了。”/7“今天几号？”|1pen 2paper 4gear 5paper 6tick 8paper 9wind
+621 h office 方码|_ 0 1 ? 2 3 4 5 ! 6|他又回到了第一步。|2“说明书呢？”/3“扫一下。”/6“怎么扫？”|1bell 2paper 4ring 5ring 6ring 7lock 9ring
+622 h tree 长凳|_ 0 1 ? 2 3 4 +a 5 6|这一次，路口的人都朝同一边看。|1“发芽了。”/3“哪边？”/7“往这儿转。”|0bird 1leaf 2wind 4wood 5wood 6step 8bird 9leaf
+630 z bed 盒|_ 0 1 2 ? 3 4 5 6 7|那只鸟，等了她半辈子。|1“钥匙还在。”/4“就差一笔。”|1lock 2gear 3paper 5paper 6leaf 7heart 8pen 9wind
+631 h room 旧表|_ 0 1 2 = 3 4 5 6 7|清晨六点，袖口比钟先醒。|2“几点？”/4“六点。”|0wind 1tick 2cloth 3bird 5cloth 6lock 7step 8heart 9wind
+632 h garden 自行车|_ 0 1 ? 2 3 4 + 5 6|这次，谁也不必赶上课铃。|1“下来！”/3“谁啊？”/5“后座还空着。”/7“等我！”|0bird 1bell 2bell 4step 5wind 6bell 8run 9bird

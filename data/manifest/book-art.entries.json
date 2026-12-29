@@ -1,0 +1,58 @@
+{
+  "production/tmp/pdfs/still01.jpg": {
+    "sha256": "1e53648215c23e249338482618f9fae21df074399ee2de4553f1969c5b35206b",
+    "size": 387824
+  },
+  "production/tmp/pdfs/still02.jpg": {
+    "sha256": "76c339f82e6010a54527fd76558c31d7dcb1959fa9e03af6c15a888bc6c50e0c",
+    "size": 547826
+  },
+  "production/tmp/pdfs/still03.jpg": {
+    "sha256": "47da849d6f28b729282204fce01ed82952bc8e18e22cdfe4d1d71a7851bcdbce",
+    "size": 375236
+  },
+  "production/tmp/pdfs/still04.jpg": {
+    "sha256": "463c0c9cea05ac7fe6167494acde0672f302bb895143234ed4380441e34aed61",
+    "size": 496218
+  },
+  "production/tmp/pdfs/still05.jpg": {
+    "sha256": "d17964ac41766f5b984eef7eba3bc5c70b5993aa2ad44730ba89492f6efcd15f",
+    "size": 408780
+  },
+  "production/tmp/pdfs/still06.jpg": {
+    "sha256": "355de8a2c413aa7d9b41d01308487fca34a56d1081297c48dd97340635e322a5",
+    "size": 443653
+  },
+  "production/tmp/pdfs/still07.jpg": {
+    "sha256": "3e0ac6ed978ba4d05b64f2b7d4bae8658b149818f668a8f9f6292ffdbea10a74",
+    "size": 388141
+  },
+  "production/tmp/pdfs/still08.jpg": {
+    "sha256": "200d9cde03ff7d831246bf5b4e59da1f0e1edbd67e7ce607db22c82241d24922",
+    "size": 382116
+  },
+  "production/tmp/pdfs/still09.jpg": {
+    "sha256": "f2fca048d7511bb9174bfba63cbf3c94f29abea8d41eb22b3201112e8edc3a28",
+    "size": 462273
+  },
+  "production/tmp/pdfs/still10.jpg": {
+    "sha256": "58b5a1a028a81723a94e5bc6669be7b8bc726ee2e612b9c941318310d6b8731e",
+    "size": 479928
+  },
+  "production/电影海报_首轮/01-浮生有相.png": {
+    "sha256": "71f3cba07246fd961c535a7315dfebeff25a5f61cc552512cd456f75f6699fde",
+    "size": 3379064
+  },
+  "production/电影海报_首轮/02-纸上身.png": {
+    "sha256": "007c285ca70cbf6184bd41cca1e8bb37c5df6f043a199e3ee0bfdf59700d779d",
+    "size": 3103625
+  },
+  "production/电影海报_首轮/03-一身轻重.png": {
+    "sha256": "7991d58d9ca4bbca03f216ec065845f6cd005692871205d7e951d6b2b938ff78",
+    "size": 2619892
+  },
+  "production/电影海报_首轮/04-恰逢春.png": {
+    "sha256": "f02d9ffb2687e4d075475232aa146e12ee2fc704c5c3381d8800ceed0fe5aae6",
+    "size": 3442718
+  }
+}

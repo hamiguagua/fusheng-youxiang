@@ -1,0 +1,27 @@
+370 z newyear 蛋糕|_ 0 + 1 2 ? 3 4 5 6|没人记得，她许了什么愿。|2“又大一岁。”/3“还剩五年。”/6“还剩两年。”|0chime 1cup 3tick 4wood 6tick 7tick 8wind 9drop
+371 h garden 房契|% 0 + 1 .纸爱好 2 3 ? 4 5|那块空白，恰好装得下一间屋。|1“平时喜欢什么？”/2“修表，听雨。”/5“多大？”/7“我？”|1bird 3tick 5paper 6pen 8lock 9wind
+372 z bright 晚香玉|_ .钟 0 ? 1 2 * 3 4 5|窗没关，夜里会有香气。|3“今年不用定时吗？”/5“等它自己开。”|0bird 1tick 2wood 4step 6leaf 7bird 8wind 9chime
+380 z park 伞|_ 0 1 2 % 3 ? 4 5 6|她在伞边，替自己的名字挡雨。|2“一米六五。”/5“哪一张？”/6“我就在这儿。”|0bird 1wood 2paper 3step 5wind 7drop 8water 9wind
+381 h lane 汽车|_ 0 1 + .钥匙 2 3 4 5 6|灯灭了，他把座椅又放低了一格。|2“好车！”/3“坐坐？”|1bell 2step 4lock 5door 6gear 7cloth 8wind 9tick
+382 h +shelf 秤|_ *信 0 1 2 ? 3 4 + 5|秤砣动了半分。|3“再轻一点。”/5“够吗？”/6“多了一枚。”|1paper 2cup 3gear 4chime 6paper 7cloth 9bird
+390 z courtyard 婚书|_ &zj 0 1 ? 2 3 4 5 6|两张纸，恰好一丝缝也没留。|2“年岁相合。”/5“家世也合。”|0leaf 2paper 3wood 5paper 6lock 7heart 8wind 9tick
+391 h shelf 秤|_ *信 0 1 .房契 2 3 4 ! 5|他没舍得拆开那封信。|2“再附一份。”/5“还有一份。”|1paper 2cup 3paper 5lock 6gear 7boom 9paper
+392 h garden 晚香玉|_ 0 1 =r 2 3 4 5 :hr 6|两人走过那扇窗，又折了回来。|2“朝南的？”/3“西边也有太阳。”/7“薄荷种这儿。”|0bird 1step 4leaf 5bird 6water 7leaf 9wind
+400 z newyear 喜|_ . 0 1 + 2 3 4 5 6|一根红绸，量了两次院子的宽。|2“近一点。”/4“好。”/6“再挂一张。”|0bell 1paper 2cloth 3cup 5gear 6paper 7lock 8cloth 9wind
+401 h flat 存折|_ 0 1 2 3 ? 4 5 6 7|两双旧拖鞋，停在图纸外。|1“先拿着。”/2“这本也给你。”/5“你们住哪儿？”|1wood 2wood 3paper 4lock 6pen 7step 8door 9wind
+402 z garden 喜|_ 0 1 + 2 3 4 5 6 7|树上的请柬，秋天才陆续寄完。|2“写几张？”/3“看风吧。”|0bird 1pen 2leaf 4wind 5chime 6step 7step 8leaf 9bird
+410 z door 钥匙|_ < 0 1 2 3 4 5 6 7|门里落着三十年的灰。|2“转一下就开。”|0wind 1cloth 2lock 3paper 4lock 5paper 6lock 7gear 8door 9wind
+411 h flat 齿轮|_ .旧表 0 1 2 3 ? 4 5 6|新房子的地板，夜里会报时。|2“今天几号？”/5“又到十五了。”|0door 1tick 2paper 3gear 4drop 5paper 7gear 8tick 9tick
+412 h garden 钥匙|_ 0 1 2 + 3 4 5 6 7|风一吹，两个院子都响。|2“就这一把？”/4“够了。”|0bird 1lock 2door 3wind 5tick 6gear 7pen 8leaf 9chime
+420 z house 画架|_ *画 0 1 + 2 3 4 5 6|她把最后一件东西，放在门外。|2“就照图上摆。”/6“还差什么？”|0door 1paper 2wood 3wood 5lock 6step 7wood 8door 9wind
+421 h house 遥控器|_ 0 1 + 2 3 4 5 ? 6|频道越来越多，沙发越来越宽。|1“你来选。”/3“都看这个？”/8“换一个？”|1cloth 2wood 4lock 5lock 6lock 7lock 9tick
+422 h +house 相机|_ 0 1 2 * 3 4 +m 5 6|青菜冒着热气，没人缺席。|2“锅给我吧。”/6“还差一个！”/7“来了。”|0bird 1cup 2cloth 3wood 4lock 5step 6run 8flash 9bell
+430 z room 日历|_ 0 ? 1 2 3 *纸吉日 4 ! 5|木头还带着山里的气味。|1“床还没到。”/3“日子挑好了。”|0wind 1wood 3paper 4cloth 5heart 7tick 9lock
+431 h train 行李|_ 0 1 + 2 3 4 5 6 7|台阶只剩一级，手却差了半寸。|1“我来。”/3“这个也给我。”/6“爸爸。”|0bell 1cloth 2wood 4wood 5step 6step 7heart 8cloth 9wind
+432 z +room 画架|_ 0 1 :zj 2 3 4 5 + 6|天还没有黑，画里的鸟先回来了。|2“你去吧。”/3“赶得上吗？”/8“刚刚好。”|0bird 1cloth 2cloth 4step 5wood 6pen 7pen 9bird
+440 z newyear 相机|_ 0 1 2 3 ? 4 5 6 7|快门响了两次，碗里都没有热气。|1“照一张。”/5“这次，我也坐。”|0cup 1flash 2step 3cup 4flash 6step 7cloth 8flash 9tick
+441 h shelf 工具箱|_ 0 + 1 2 = 3 4 5 6|箱子又重了，他换了一只手提。|1“还疼吗？”/2“没事。”/5“真没事。”|0ring 1heart 3wood 4lock 6heart 7lock 8lock 9wind
+442 h +train 行李|_ 0 1 2 + 3 4 5 6 7|最小的一只包，自己上了台阶。|2“这个，我背。”/4“好。”|0bell 1cloth 2cloth 3wood 5step 6cloth 7chime 8step 9bird
+450 z desk 画笔|_ 0 1 2 ? 3 4 5 6 7|窗上那只手，比她早了一瞬。|2“歪了。”/4“这样握……”|0wind 1pen 2pen 3cloth 5wood 6wind 7cloth 8heart 9pen
+451 h house 木柱|_ 0 .纸值班表 1 2 ! 3 4 5 6|梁上没有钟，也知道过了几年。|1“今晚谁值？”/3“我。”|0tick 1wood 3cloth 4wood 5heart 6gear 7pen 8door 9wood
+452 z +desk 木马|_ 0 1 ? 2 3 4 5 +g 6|有一小块天，刚够它张开翅膀。|2“这里呢？”/3“你来画。”/8“它要飞了。”|0bird 1pen 2paper 4cloth 5pen 6pen 7wind 9bird

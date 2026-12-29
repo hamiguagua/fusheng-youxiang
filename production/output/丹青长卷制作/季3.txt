@@ -1,0 +1,27 @@
+190 z moon 镜|. 0 = 1 2 3 ? 4 5 6|她已经走了，镜子还在等。|1“这儿，还有一点。”|0water 1cloth 3cloth 4cloth 5heart 7cloth 8tick 9wind
+191 h school 相机|. 0 &hj 1 2 + 3 4 ? 5|鞋底下，各藏着一个春天。|1“高个儿，站后面。”/5“好了。”|2step 3cloth 4step 6step 7flash 9step
+192 z +room 照片|_ 0 =f 1 2 2 ? 3 + 4|每一颗，都在原来的地方。|2“修好了。”/6“有刚才那张吗？”|1flash 3paper 5paper 7cloth 9chime
+200 z door 面具|_ 0 1 ? 2 * 3 4 = 5|今天，该带哪一张脸出门。|3“今天人多。”|1wood 2cloth 4wood 6cloth 7lock 9door
+201 h courtyard 鞋|. 0 # 1 + 2 3 4 ? 5|空心入网。鞋边围满了人。|1“新款？”/4“看这儿！”|1run 3cloth 5drop 6wood 7wave 9step
+202 h +courtyard 鞋|% 0 . 1 - 2 3 +j 4 5|两道白，跑在同一条线上。|1“开胶了。”/7“这下像一队了。”|0run 1paper 3cloth 5paper 6paper 8step 9run
+210 z class 巾|_ 0 1 &zr 2 - 3 4 school/5 school/6|袖口，露出了一点红。|1“就差你了。”/5“我也有。”|1cloth 2cloth 4wind 6cloth 7step 8bell 9wind
+211 h school 自行车|_ 0 +f 1 2 ? 3 4 lane/5 lane/6|那一声车铃，他听见了。|2“这儿！”/5“再等一下。”|0bell 1ring 3step 4run 6tick 7wind 8step 9gear
+212 z +courtyard 巾|. 0 1 :zr 2 + +hills/3 +hills/4 +hills/5 +hills/6|风一来，操场就起飞了。|1“你挑哪个颜色？”/5“还是红的。”|1cloth 2cloth 4wind 6run 7run 8wind 9wind
+220 z moon 手机|. 0 1 + 2 3 ? 4 5 6|夜里，星星都搬进了房间。|3“再等一颗。”|1ring 2lock 4ring 5chime 7ring 8heart 9bird
+221 h bed 信|_ 0 1 = 2 3 4 - 5 6|写满三页，只寄得出一个字。|3“这句，算了。”|1pen 2paper 4cloth 5paper 6paper 8paper 9wind
+222 h +street 信|. 0 + 1 2 ?r 3 :hr 4 5|站牌从身后退了两次。|2“这个，给你。”/5“我的车……”/7“走一站吧。”|1paper 3cloth 4paper 6bell 8step 9wind
+230 z -street 手机|_ 0 @ +hills/1 2 = 3 4 - 5|她还在山那边。我在等车。|3“刚到。”/5“还有末班车吗？”|0wave 1flash 3bird 4ring 6wind 7ring 9door
+231 h corridor 结|. 0 :hj 1 =j 2 3 ? 4 5|绳结两头，挂着不同的话。|2“是兄弟吧？”/4“你就说是你。”|1cloth 3boom 5heart 6cloth 8step 9bell
+232 h +school 结|:hj 0 1 - 2 3 4 =j :hj 5|他说得很轻，刚好够一个人听见。|1“他又……”/7“对不起。”|2heart 4cloth 5cloth 6step 8leaf 9bird
+240 z room 手机|_ 0 > 1 2 3 4 ! 5 6|一根手指，划过四季。|1“就一小会儿。”|1ring 2cloth 3bird 4wave 5leaf 6wind 8tick 9wind
+241 h class 面具|_ 0 1 + 2 3 4 - 5 6|笑声停下的时候，他还在笑。|1“你也觉得好笑？”/3“嗯。”|0bell 1step 2wood 4cloth 5heart 6wood 8step 9bell
+242 h school 自行车|_ 0 1 + 2 +f 3 4 +lane/5 +lane/6|他把最响的那一声留给父亲。|1“这儿！”/3“爸！”/5“上来！”|0bell 1ring 2run 4step 6cloth 7wood 8gear 9bird
+250 z families 志愿|. 0 &zm 1 2 =f 3 ? 4 5|还剩最后两格，正好够写名字。|2“离家近。”/5“这个稳当。”|1pen 3paper 4pen 6pen 8pen 9paper
+251 h moon 手机|_ 0 1 + 2 street/3 street/4 street/? street/5 street/6|昨夜的英雄，在路口站了很久。|3“我来！”/7“请……”|1ring 2boom 4chime 5step 6wind 8heart 9step
+252 z bright 志愿|_ 0 &zm 1 2 3 +f 4 + 5|纸的背面，装得下很多座城。|2“你想去哪？”/6“还有呢？”|0bird 1paper 3cloth 4pen 5pen 7pen 9wave
+260 z -river 桥|_ 0 1 ? 2 3 4 = 5 6|桥底下，有人等了很久。|3“后面的人，别挤。”|1step 2step 4wood 5wave 6water 8wind 9water
+261 h bed 手机|. 0 + 1 2 ? 3 4 5 6|窗外的那一次，没有重来。|2“再来一局。”|1ring 3lock 4tick 6bell 7bird 8tick 9wind
+262 h river 桥|_ 0 +j 1 2 3 4 :hj 5 6|木板排在一起，刚好一座戏台。|2“横过来试试。”/7“开场了！”|1wood 3gear 4wood 5wood 6step 8bell 9bird
+270 z school 照片|_ 0 1 + 2 * 3 4 ? 5|照片背后，还少一句话。|1“都笑一笑。”/8“那时候，我想……”|1bell 2flash 4paper 6cloth 7paper 9wind
+271 h class 书|_ 0 1 + 2 .纸以后 3 ? 4 5|写到最后一栏，笔尖停了。|3“还要一辆……”|1paper 2pen 4pen 6pen 8tick 9bell
+272 z school 相机|_ 0 1 + 2 :zm 3 4 5 6|最后一张，谁都没来得及站好。|1“好了，散吧。”/5“再拍一张！”|1flash 2step 4cloth 6chime 7run 8flash 9wind

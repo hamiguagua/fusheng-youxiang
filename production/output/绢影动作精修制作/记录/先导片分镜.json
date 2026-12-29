@@ -1,0 +1,219 @@
+[
+ {
+  "key": 310,
+  "name": "开门",
+  "source_frame": 2303,
+  "begin": 0,
+  "end": 123
+ },
+ {
+  "key": 10,
+  "name": "表针",
+  "source_frame": 375,
+  "begin": 123,
+  "end": 240
+ },
+ {
+  "key": 10,
+  "name": "平安",
+  "source_frame": 703,
+  "begin": 240,
+  "end": 334
+ },
+ {
+  "key": 10,
+  "name": "有出息",
+  "source_frame": 1313,
+  "begin": 334,
+  "end": 383
+ },
+ {
+  "key": 10,
+  "name": "嫁得好",
+  "source_frame": 1409,
+  "begin": 383,
+  "end": 425
+ },
+ {
+  "key": 10,
+  "name": "门外",
+  "source_frame": 1613,
+  "begin": 425,
+  "end": 486
+ },
+ {
+  "key": 10,
+  "name": "第一声",
+  "source_frame": 2084,
+  "begin": 486,
+  "end": 644
+ },
+ {
+  "key": 21,
+  "name": "名字",
+  "source_frame": 1445,
+  "begin": 644,
+  "end": 744
+ },
+ {
+  "key": 11,
+  "name": "报喜",
+  "source_frame": 773,
+  "begin": 744,
+  "end": 861
+ },
+ {
+  "key": 100,
+  "name": "一只鸟",
+  "source_frame": 1563,
+  "begin": 861,
+  "end": 963
+ },
+ {
+  "key": 100,
+  "name": "擦去",
+  "source_frame": 1858,
+  "begin": 963,
+  "end": 1095
+ },
+ {
+  "key": 100,
+  "name": "人",
+  "source_frame": 2450,
+  "begin": 1095,
+  "end": 1215
+ },
+ {
+  "key": 41,
+  "name": "不疼",
+  "source_frame": 3046,
+  "begin": 1215,
+  "end": 1312
+ },
+ {
+  "key": 50,
+  "name": "不许哭",
+  "source_frame": 424,
+  "begin": 1312,
+  "end": 1407
+ },
+ {
+  "key": 271,
+  "name": "长大",
+  "source_frame": 2360,
+  "begin": 1407,
+  "end": 1536
+ },
+ {
+  "key": 321,
+  "name": "举杯",
+  "source_frame": 2081,
+  "begin": 1536,
+  "end": 1633
+ },
+ {
+  "key": 400,
+  "name": "红绸",
+  "source_frame": 2647,
+  "begin": 1633,
+  "end": 1719
+ },
+ {
+  "key": 410,
+  "name": "三十年",
+  "source_frame": 1055,
+  "begin": 1719,
+  "end": 1769
+ },
+ {
+  "key": 200,
+  "name": "面具",
+  "source_frame": 1537,
+  "begin": 1769,
+  "end": 1836
+ },
+ {
+  "key": 310,
+  "name": "月亮",
+  "source_frame": 407,
+  "begin": 1836,
+  "end": 1920
+ },
+ {
+  "key": 310,
+  "name": "观众",
+  "source_frame": 521,
+  "begin": 1920,
+  "end": 2032
+ },
+ {
+  "key": 310,
+  "name": "光",
+  "source_frame": 759,
+  "begin": 2032,
+  "end": 2186
+ },
+ {
+  "key": 310,
+  "name": "手心",
+  "source_frame": 1058,
+  "begin": 2186,
+  "end": 2316
+ },
+ {
+  "key": 470,
+  "name": "掌声",
+  "source_frame": 2508,
+  "begin": 2316,
+  "end": 2395
+ },
+ {
+  "key": 310,
+  "name": "回头",
+  "source_frame": 2860,
+  "begin": 2395,
+  "end": 2596
+ },
+ {
+  "key": 310,
+  "name": "一息",
+  "source_frame": 3061,
+  "begin": 2596,
+  "end": 2628
+ },
+ {
+  "key": 721,
+  "name": "阿衡",
+  "source_frame": 1739,
+  "begin": 2628,
+  "end": 2751
+ },
+ {
+  "key": 720,
+  "name": "阿照",
+  "source_frame": 1619,
+  "begin": 2751,
+  "end": 2891
+ },
+ {
+  "key": 521,
+  "name": "归林",
+  "source_frame": 381,
+  "begin": 2891,
+  "end": 3019
+ },
+ {
+  "key": 722,
+  "name": "童年",
+  "source_frame": 627,
+  "begin": 3019,
+  "end": 3240
+ },
+ {
+  "key": 0,
+  "name": "浮生有相",
+  "source_frame": 3240,
+  "begin": 3240,
+  "end": 3600
+ }
+]

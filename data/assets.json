@@ -1,0 +1,89 @@
+[
+  {
+    "id": "viewer",
+    "asset": "viewer.zip",
+    "title": "离线放映厅、分集索引及完整缩略图",
+    "extract": "screenings",
+    "files": 227,
+    "size": 51486353,
+    "sha256": "69531772237466c428c9f5572af9bb24b4d4319194f7e2ee5c6f951838e3025b",
+    "unpacked": 51596085,
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/viewer.zip"
+  },
+  {
+    "id": "covers",
+    "asset": "covers.zip",
+    "title": "216 张分集封面、8 张主海报及先导片封面",
+    "extract": "screenings",
+    "files": 225,
+    "size": 313066221,
+    "sha256": "68ec78a55f4bc1b57b6b3d78653f4b5d68323fa6746900526f210b60f9620a1f",
+    "unpacked": 313015793,
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/covers.zip"
+  },
+  {
+    "id": "artwork",
+    "asset": "artwork.zip",
+    "title": "分层作画素材、角色造型及 215 份动作轨迹",
+    "extract": "project",
+    "files": 275,
+    "size": 159614180,
+    "sha256": "ea74f812235130bdb99fda5fc7ef0cea038cc5a42f43e6157c6b29e0ba11a0bb",
+    "unpacked": 159557418,
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/artwork.zip"
+  },
+  {
+    "id": "score",
+    "asset": "score.zip",
+    "title": "主题曲、歌词播放器、配乐分轨及《光》声场",
+    "extract": "project",
+    "files": 14,
+    "size": 144133656,
+    "sha256": "f99dc1db47dc6eb0fdec2708674d73e7eb951053d12be6335e68c173c04a76c8",
+    "unpacked": 183020631,
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/score.zip"
+  },
+  {
+    "id": "mixes",
+    "asset": "mixes.zip",
+    "title": "第一季前五组共 15 集的原始混音",
+    "extract": "project",
+    "files": 15,
+    "size": 268292183,
+    "sha256": "5441d27b2bf231eaa16a83ddd9d7b28c2e04e94e584c0aa8d609a0f125409288",
+    "unpacked": 284544660,
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/mixes.zip"
+  },
+  {
+    "id": "book-art",
+    "asset": "book-art.zip",
+    "title": "系列创作总纲所用的四张海报和十幅分镜",
+    "extract": "project",
+    "files": 14,
+    "size": 16919388,
+    "sha256": "84f34ef208cbb34943f33a4f279d6c1a65f9bc2c039930025575729c67792d3c",
+    "unpacked": 16917294,
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/book-art.zip"
+  },
+  {
+    "id": "light-study",
+    "asset": "light-study.zip",
+    "title": "《光》转脸上下对照、7 秒片段及手机预览",
+    "extract": "screenings",
+    "files": 3,
+    "size": 80112906,
+    "sha256": "38c24233d8bb3f9e49c8f3f316b32295912f2a3606c13937ec0d7f7a6ba22c23",
+    "unpacked": 80112362,
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/light-study.zip"
+  },
+  {
+    "id": "series-guide",
+    "asset": "series-guide.pdf",
+    "title": "《浮生有相》系列创作总纲 · 52 页",
+    "extract": "documents",
+    "files": 1,
+    "size": 21415851,
+    "sha256": "61ac3817e388c0bc5407cd9506259b2c42dbe9a1564e02f209549a614074d006",
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/series-guide.pdf"
+  }
+]

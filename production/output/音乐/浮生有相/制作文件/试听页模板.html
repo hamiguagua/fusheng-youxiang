@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>浮生有相 · 总主题曲</title>
+<style>
+*{box-sizing:border-box}
+:root{--light:#f5ead1;--gold:#eaba77;--soft:#b6c4ba;--serif:"STSong","Songti SC","Noto Serif CJK SC",SimSun,serif;--sans:"Microsoft YaHei","Pingfang SC",sans-serif;color-scheme:dark}
+body{background:radial-gradient(ellipse at 7% 23%,#34433f 0%,#142628 50%,#09161a 96%);color:var(--light);margin:0;min-height:100vh;min-height:100svh;font-family:var(--serif);display:grid;place-items:center}
+main{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(34px,6vw,100px);width:min(90vw,1100px);align-items:center;padding:4vh 0}
+figure{padding:0;margin:0;position:relative}
+figure img{display:block;aspect-ratio:2/3;object-fit:cover;width:min(38vw,56vh,448px);border:1px solid #ebc58952;box-shadow:0 16px 54px #0006}
+.panel{display:flex;flex-direction:column;min-width:0;height:min(84vh,672px);min-height:430px}
+header{border-bottom:1px solid #d9c39942;padding:0 0 20px;display:flex;flex-direction:column;gap:9px}
+.small{display:flex;gap:13px;align-items:center;font-size:12px;letter-spacing:3px;font-family:var(--sans);color:var(--gold)}
+.small i{width:26px;height:1px;background:var(--gold)}
+h1{font:normal clamp(39px,4.1vw,62px)/1.2 "STKaiti","KaiTi","Songti SC",var(--serif);letter-spacing:.135em;margin:0}
+h1 span{font:normal 12px var(--sans);color:var(--soft);letter-spacing:.12em;white-space:nowrap;display:inline-block;margin-left:12px}
+.sub{color:#d4d9cb;letter-spacing:2px;font:14px/1.5 var(--serif)}
+.lyrics{position:relative;overflow:auto;min-height:0;flex:1;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#d6c79f50 transparent;mask-image:linear-gradient(transparent,#000 10%,#000 87%,transparent);padding-right:4px}
+#poem{padding:28px 0 38px}
+button{background:none;color:inherit;border:0;cursor:pointer;font:inherit;padding:0;touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:1px solid var(--gold);outline-offset:3px}
+.line{text-align:left;display:flex;gap:9px;align-items:baseline;min-height:37px;font-size:clamp(16px,1.6vw,22px);line-height:1.9;width:100%;color:#b0bdb3;letter-spacing:.035em;transition:color .35s,transform .35s;padding:1px 0}
+.line b{font:normal 11px var(--sans);color:#bcaa85;min-width:37px;text-align:center;letter-spacing:2px}
+.line.group{margin-top:15px}.line:first-child{margin-top:0}
+.line.interlude{font:italic 14px/2.3 var(--serif);letter-spacing:.2em}
+.line:hover{color:#ffeed0}
+.line.current,.line.current b{color:var(--gold)}
+.line.current{transform:translateX(4px);text-shadow:0 0 20px #dfad6340}
+.line.current span{color:#ffdfa1}
+footer{padding-top:10px;border-top:1px solid #cbb0814d}
+.readout{display:flex;justify-content:space-between;align-items:center;gap:10px;font:12px Georgia,serif;letter-spacing:1px;color:var(--soft);font-variant-numeric:tabular-nums}
+#now{font:13px var(--serif);letter-spacing:3px;color:var(--gold)}
+#seek{width:100%;height:21px;display:block;appearance:none;background:transparent;margin:5px 0 8px;cursor:pointer;--pct:0%}
+#seek::-webkit-slider-runnable-track{background:linear-gradient(to right,var(--gold) var(--pct),#ffffff36 var(--pct));height:2px}
+#seek::-moz-range-track{background:linear-gradient(to right,var(--gold) var(--pct),#ffffff36 var(--pct));height:2px}
+#seek::-webkit-slider-thumb{appearance:none;background:var(--gold);height:11px;width:11px;border-radius:50%;margin-top:-4px}
+#seek::-moz-range-thumb{background:var(--gold);height:11px;width:11px;border:0;border-radius:50%}
+.controls{display:flex;justify-content:center;align-items:center;gap:clamp(20px,3vw,45px)}
+.controls button{display:grid;place-items:center;border-radius:50%;width:42px;height:42px;color:#f4e5c7}
+.controls button:hover{background:#fff1}
+.controls svg{width:25px;height:25px;fill:currentColor}
+#play{width:55px;height:55px;background:var(--gold);color:#102022;box-shadow:0 4px 24px #dfac5e1f}
+#play:hover{background:#ffdb9d}#pauseIcon{display:none}.playing #pauseIcon{display:inline}.playing #playIcon{display:none}
+@media(max-width:760px),(max-aspect-ratio:9/11){
+main{grid-template-columns:1fr;width:89vw;height:100vh;height:100svh;padding:calc(4svh + env(safe-area-inset-top)) 0 calc(3svh + env(safe-area-inset-bottom));display:block;position:relative;min-height:510px}
+figure{position:absolute;right:0;top:calc(4svh + env(safe-area-inset-top));z-index:1}figure img{height:clamp(96px,18.5svh,171px);width:auto;object-fit:contain}
+.panel{min-height:0;height:100%}header{gap:9px;padding-right:31%;height:calc(clamp(96px,18.5svh,171px) + 18px);justify-content:center;padding-bottom:18px}
+.small{font-size:10px;gap:7px;letter-spacing:2px}.small i{width:12px}h1{font-size:clamp(29px,9vw,47px);letter-spacing:.065em}h1 span{display:block;margin:6px 0 0;font-size:11px}.sub{font-size:12px;letter-spacing:1px}
+.line{font-size:clamp(16px,4.6vw,22px);line-height:1.75;gap:4px;letter-spacing:.012em;min-height:35px}.line b{min-width:33px}
+#play{width:51px;height:51px}.controls{gap:30px}
+}
+@media(max-height:600px){header .sub{display:none}.panel{min-height:0}.line{min-height:31px}header{padding-bottom:10px}.controls #play{height:44px;width:44px}#seek{margin-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<figure><img alt="《浮生有相》海报，河岸上的阿照与阿衡，水中倒映着儿时的身影" src="data:image/png;base64,%%POSTER%%"></figure>
+<div class="panel">
+<header><div class="small">原声 01 <i></i> 系列总主题曲</div><h1>浮生有相<span>纯音乐版</span></h1>
+<div class="sub">阿照与阿衡的双人歌词</div></header>
+<div class="lyrics" id="scroller" aria-label="同步歌词，点击任意一句跳转到对应段落"><div id="poem"></div></div>
+<footer>
+<div class="readout"><time id="elapsed">00:00</time><div id="now">序曲 · 河面</div><time id="total">04:00</time></div>
+<input type="range" id="seek" min="0" max="240" step="0.05" value="0" aria-label="播放进度">
+<div class="controls">
+<button id="prev" type="button" aria-label="上一段" title="上一段"><svg viewBox="0 0 30 30"><path d="M7 6h2v18H7zm16 0v18L10 15Z"/></svg></button>
+<button id="play" type="button" aria-label="播放" title="播放或暂停"><svg viewBox="0 0 30 30"><path id="playIcon" d="M8 4v22L26 15Z"/><path id="pauseIcon" d="M8 5h5v20H8zm9 0h5v20h-5Z"/></svg></button>
+<button id="next" type="button" aria-label="下一段" title="下一段"><svg viewBox="0 0 30 30"><path d="M21 6h2v18h-2zM7 6v18l13-9Z"/></svg></button>
+</div>
+</footer>
+</div>
+</main>
+<audio id="track" preload="auto" src="data:audio/mpeg;base64,%%MP3%%"></audio>
+<script>
+const rows=%%ROWS%%;
+const $=s=>document.getElementById(s), song=$('track'), sc=$('scroller'), seek=$('seek'), heading=$('now');
+let current=-1, hold=0, section='';
+const format=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0');
+const reduced=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+const groups=rows.filter(r=>r.length>3).map(r=>r[0]);
+const names=rows.map(r=>(section=r[3]||section));
+function go(t){hold=0;song.currentTime=Math.max(0,Math.min(t,song.duration||240));sync(true);start()}
+function start(){song.play().catch(()=>{heading.textContent='请点播放键继续'})}
+const lines=rows.map((r,i)=>{
+ const item=document.createElement('button');item.type='button';
+ item.className='line'+(r[3]?' group':'')+(r[1]?'':' interlude');
+ const who=document.createElement('b'),text=document.createElement('span');
+ who.textContent=r[1]?(r[1]==='合'?'合唱':r[1]):'·';
+ text.textContent=r[1]?r[2]:r[2]+'　'+r[3];
+ item.append(who,text);item.title='从 '+format(r[0])+' 播放';item.onclick=()=>go(r[0]);$('poem').append(item);return item;
+});
+function sync(force=false){
+ const t=song.currentTime, duration=song.duration||240;
+ seek.value=t;seek.style.setProperty('--pct',(100*t/duration)+'%');
+ $('elapsed').textContent=format(t);$('total').textContent=format(Math.round(duration));
+ let i=0;while(i+1<rows.length&&rows[i+1][0]<=t+.012)i++;
+ if(i===current&&!force)return;
+ if(current>=0){lines[current].classList.remove('current');lines[current].removeAttribute('aria-current')}
+ lines[i].setAttribute('aria-current','true');lines[i].classList.add('current');current=i;
+ heading.textContent=(rows[i][1]||rows[i][2])+' · '+names[i];
+ if(Date.now()>hold||force)sc.scrollTo({top:Math.max(0,lines[i].offsetTop-(sc.clientHeight-lines[i].offsetHeight)*.43),behavior:reduced||force?'instant':'smooth'});
+}
+['wheel','touchmove'].forEach(k=>sc.addEventListener(k,()=>hold=Date.now()+4800,{passive:true}));
+function toggle(){if(song.paused){if(song.ended)song.currentTime=0;hold=0;sync(true);start()}else song.pause()}
+$('play').onclick=toggle;
+$('next').onclick=()=>go(groups.find(x=>x>song.currentTime+.1)??0);
+$('prev').onclick=()=>go(groups.filter(x=>x<song.currentTime-1.8).pop()??0);
+seek.oninput=()=>{hold=0;song.currentTime=Number(seek.value);sync(true)};
+song.addEventListener('loadedmetadata',()=>{seek.max=song.duration;sync(true)});
+song.addEventListener('timeupdate',()=>sync());
+song.addEventListener('play',()=>{$('play').classList.add('playing');$('play').setAttribute('aria-label','暂停')});
+song.addEventListener('pause',()=>{$('play').classList.remove('playing');$('play').setAttribute('aria-label','播放')});
+song.addEventListener('ended',()=>{heading.textContent='曲终 · 浮生有相'});
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&!['BUTTON','INPUT'].includes(e.target.tagName)){e.preventDefault();toggle()}});
+window.addEventListener('resize',()=>sync(true));sync(true);
+</script></body></html>

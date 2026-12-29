@@ -1,0 +1,27 @@
+640 z +street 花|_ 0 *纸证件 1 % 2 3 ? 4 5|她没报姓名，花已经包好了。|1“都收起来了。”/5“还是老样子？”/7“你记得？”|0step 1lock 2paper 3door 4step 5leaf 6cloth 8bird 9wind
+641 h stage 话筒|_ 0 +j 1 2 3 ? 4 5 6|他在桌上画了一个小小的圆。|1“下面有请……”/3“我说两……”|0bell 1wood 3cloth 4wind 5heart 7wood 8tick 9wind
+642 h +clock 茶|_ 0 1 2 ? 3 4 +f 5 6|那天下午，四只杯子都添了水。|1“坏在哪儿？”/2“路过。”/4“坐吧。”|0bird 1door 2step 3step 5cup 6water 8cup 9chime
+650 z +desk 画笔|_ 0 1 ? 2 3 4 5 + 6|那道弯，她再也画不出第二遍。|2“还差一点。”/3“手怎么……”/8“就这样吧。”|1paper 2pen 4pen 5heart 6pen 7wind 9bird
+651 h clock 手机|_ 0 1 ? 2 3 4 5 = 6|铺里响了十二遍，桌上一次也没有。|1“今天几号？”/3“再等一会儿。”|0tick 1gear 2tick 4wood 5tick 6cloth 7chime 9tick
+652 z bright 画|_ 0 1 2 + 3 4 5 6 7|她翻得慢，一群鸟飞得快。|1“这张七岁。”/4“这张，昨天。”|0bird 1paper 2paper 3paper 5paper 6leaf 7bird 8bird 9wind
+660 z bright 牵牛花|_ 0 1 + 2 3 4 5 6 7|没有人催，影子走完了窗台。||0bird 1leaf 2wind 4tick 5bird 6wind 7bell 8leaf 9wind
+661 h house 花生|_ 0 1 2 ? 3 4 5 6 7|有一双筷子，一直那么干净。|1“老样子。”/4“今天……”/8“搁这儿吧。”|0door 1wood 2cup 3wood 5wind 6cloth 7cup 8wood 9tick
+662 h tree 长凳|_ 0 1 ? 2 3 4 +a 5 6|花开到哪儿，长凳就搬到哪儿。|1“今天坐哪儿？”/3“那棵白的。”|0bird 1leaf 2wood 4step 5wood 6wind 8bird 9leaf
+670 z river 欠条|_ 0 1 2 * 3 4 5 6 7|水干以后，纸上一个字也没有。|2“为了你……”|0wave 1paper 2paper 3wind 4cloth 5drop 6water 7water 8paper 9bird
+671 h clock 木牌|_ 0 1 2 + 3 4 5 6 7|他把价目表翻了个面。|1“能修吗？”/4“先讲讲它吧。”/7“那一年……”|0door 1wood 2pen 3wood 5bell 6gear 7tick 8wood 9wind
+672 z +school 画笔|_ 0 1 + 2 3 4 5 6 7|纸不够大，就把两张桌子拼起来。|1“还是靠窗？”/3“给你留着呢。”/6“还可以再画。”|0bell 1step 2wood 4paper 5pen 6wood 7pen 8pen 9bird
+680 z lane 灯|_ 0 1 2 ? 3 4 5 6 7|巷子没变短，脚步声却近了。|1“奶奶……”/4“等一下。”|0wind 1step 2cloth 3heart 5wood 6cloth 7step 8step 9bell
+681 h clock 木马|_ 0 1 ? 2 3 4 = 5 6|那只小轮子，走了六十年。|1“爷爷，轮子松了。”/3“谁修过？”/7“我认得。”|0bell 1gear 2wood 4gear 5wood 6heart 8run 9tick
+682 h bright 旧表|_ 0 1 2 ? 3 4 5 +b 6|两只耳朵，听见了同一秒。|2“听。”/4“听见什么？”/8“它在走。”|1gear 2lock 3tick 5cloth 6tick 7tick 9bird
+690 z train 伞|_ 0 1 +r ? 2 3 4 5 6|她把没说完的话，折了三折。|1“这回走得远。”/4“你要……”/6“带把伞。”|0bell 1step 2cloth 5wind 6cloth 7door 8bell 9water
+691 h courtyard 钓竿|_ 0 1 ? 2 3 4 + river/5 river/6|鱼没上钩，月亮先上来了。|1“在家吗？”/3“什么坏了？”/5“河边缺个人。”|0knock 1door 2step 4cloth 5wood 6bell 8wave 9drop
+692 z garden 花生|_ 0 1 2 3 + 4 5 6 7|不管几点回来，桌边还有一角。|2“又来一个！”/5“添双筷子。”|0bird 1door 2step 3cup 4wood 6knock 7step 8wood 9wind
+700 z moon 走马灯|_ 0 1 2 3 4 5 ? 6 7|原来，那一格里还有一个人。|7“是你呀。”|0wind 1bell 2gear 3pen 4step 5paper 6bell 8bird 9wind
+701 h room 糖|_ 0 1 2 ? 3 4 ~ 5 6|那颗糖，已经粘在了糖纸上。|1“爷爷的衣裳。”/4“怎么还在？”/8“爸……”|0wind 1cloth 2cloth 3paper 5heart 6paper 7cloth 8drop 9wind
+702 z garden 花籽|_ 0 1 2 + 3 4 5 6 7|第二年，整条巷子都回了信。|1“这是什么花？”/4“明年告诉你。”|1paper 2pen 3leaf 5wind 6drop 7water 8bird 9chime
+710 z bed 行李|_ 0 1 2 3 4 5 6 7 8|箱底的两枚发卡，刚好压住画角。||0wind 1lock 2cloth 3paper 4wood 5cloth 6paper 7heart 8pen 9bird
+711 h tree 秤|_ 0 1 +b 2 3 4 5 6 7|两头都轻了，风一来就动。|1“还称吗？”/3“借我坐坐。”|0wind 1gear 2wood 4wood 5cloth 6step 7wind 8bird 9bell
+712 h tree 长凳|_ 0 1 2 + 3 4 5 6 7|两个影子长起来，两个影子跑过来。|1“该回去了？”/4“天还早。”|0leaf 1bird 2wind 3step 5run 6run 7chime 8leaf 9wind
+720 z +desk 尺|_ 0 1 2 3 ? 4 5 6 7|尺子落在桌边，没有碰到那只鸟。|2“还有一只翅膀。”/5“我看看。”|0bird 1pen 2paper 3pen 4wood 6heart 7wood 8wind 9bird
+721 h bright 木马|_ 0 1 2 3 ? 4 5 6 7|那天，他没给表上发条。|2“又停了。”/5“等我一会儿。”/8“走吧。”|0tick 1tick 2cloth 3wood 4bell 6gear 7step 8step 9wind
+722 z tree 巾|_ 0 1 2 3 4 5 6 7 8|风掀开一角，春天就在纸上。||0bird 1leaf 2run 3wind 4cloth 5paper 6gear 7bird 8chime 9wind

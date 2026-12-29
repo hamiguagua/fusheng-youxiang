@@ -1,0 +1,27 @@
+460 z newyear 酒壶|_ 0 +r 1 + 2 3 ? 4 5|杯沿那道缺口，还在原来的位置。|2“我就喝茶。”/4“好啊。”/7“难得……”|1cup 2cloth 3gear 5heart 6cup 8cloth 9drop
+461 h office 椅|_ 0 1 + 2 3 4 5 ! 6|顶上那盏灯，比人脸还清楚。|1“请坐。”/3“再近一点。”/7“谁在说话？”|0bell 1step 2gear 4step 5gear 6step 7gear 9wind
+462 z garden 椅|_ 0 1 + 2 3 4 5 :zr 6|迟来的人，鞋底还沾着春泥。|1“坐哪儿？”/3“往这边走。”|1step 2cup 4wood 5wood 6step 7cup 9bird
+470 z stage 手|_ 0 1 + 2 3 ? 4 5 6|茶凉了，台上的人还在鞠躬。|3“好！”/6“还没停？”|0bell 1wood+wood:0.68 2wood 4wood 5wood+wood:0.71 7wood 8heart 9wood
+471 h newyear 杯|_ 0 1 = 2 3 4 ? 5 6|那一寸，后来长成了一圈年轮。|1“规矩你懂的。”/3“低一点。”|0cup 1cloth 2cup 4wood 5tick 6gear 8wood 9heart
+472 h bright 长凳|_ 0 ? 1 2 3 4 5 + 6|最后一截木头，刚好垫平一只脚。|2“这把椅子呢？”/3“借我把锤子。”|1wood 3gear 4wood 5wood 6wood 7step 9bird
+480 z office 椅|_ 0 +r 1 2 ? 3 4 5 6|她认得扶手上那道旧划痕。|2“今天能准点走吗？”/5“我们以前……”|0tick 1step 3bell 4gear 6wood 7heart 8cloth 9tick
+481 h office 录音机|_ 0 ^ 1 2 3 ? 4 5 6|回声里有他咳嗽的声音。|2“还有别的想法吗？”/4“没有。”/6“再听一遍。”/8“没有。”|0door 1step 3wood 4ring 5gear 7lock 8ring 9wind
+482 h stage 手|_ 0 1 + 2 3 4 5 6 7|散场以后，孩子才醒。|2“困啦？”/3“嘘。”|0chime 1wood 2wood 4wood 5cloth 6heart 7cloth 8wind 9bird
+490 z shelf 礼簿|_ 0 1 .纸挂号单 2 3 ? 4 5 6|最后一页，有一串很久以前的号码。|1“都记着呢。”/6“明天……”|0paper 1pen 2paper 4ring 5paper 7paper 8ring 9tick
+491 h courtyard 秤|_ 0 1 + 2 3 4 ? 5 6|砣挪了一格，台阶高了一寸。|1“就这么多。”/3“再挪一点。”|0step 1gear 2wood 4gear 5boom 6wood 8boom 9drop
+492 z garden 礼簿|_ 0 1 ? 2 3 4 +m 5 6|新郎的名字都写到了第三页。|1“记上。”/3“随多少？”/5“他不吃葱。”/7“小的怕辣。”|1cup 2paper 4pen 5cup 6pen 8paper 9bird
+500 z house 碗|_ 0 1 + 2 3 4 ! 5 6|桌沿是直的，水面也是。|1“一人一半。”/3“我端得平。”|1cup 2water 4cloth 5drop 6heart 8water 9drop
+501 h park 围栏|_ 0 1 ? 2 3 +b 4 5 6|脚印旁边，又多了一双小脚印。|1“跟紧了。”/6“我也会！”|0leaf 1step 2cloth 4step 5run 7step 8heart 9wind
+502 h garden 橘子|_ 0 1 2 ? 3 4 5 +g 6|少了一个橘子，多了六瓣。|1“没零钱了。”/4“那怎么办？”/8“甜！”|1gear 2drop 3cloth 5leaf 6paper 7chime 9bird
+510 z office 画笔|_ 0 .纸迁建 1 2 = 3 4 5 6|回程的车，开过一条很长的黑街。|1“就差您了。”/5“灯呢？”|1paper 3pen 4lock 6lock 7lock 8wind 9door
+511 h stage 奖杯|_ 0 1 + * house/2 house/3 house/4 house/! house/5|桌面上，有一圈很甜的水。|1“恭喜！”/3“替我留一块。”|1bell 2flash 4cup 5door 6tick 7drop 9wind
+512 z +school 长凳|_ 0 1 +f 2 3 4 5 + 6|墙上两张课表，挨得很近。|1“夜里也开？”/3“我坐第一排。”/8“换你教我。”|0bell 1door 2wood 4pen 5wood 6pen 7wood 9chime
+520 z hills 山门|_ 0 1 2 3 ^ 4 5 ? 6|那天，山门后面第一次看见了天。|1“再搬一块。”/5“落成啦！”|0bird 1wood 2boom 3boom 4gear 6bell 7wind 9wind
+521 h hills 小鹿|_ 0 1 <相机 2 3 4 ? 5 6|洗出来以后，他看了很久的右下角。|2“别动。”/7“它在等谁？”|0bird 1leaf 3cloth 4flash 5step 6leaf 8heart 9wind
+522 z hills 山门|_ 0 1 ? 2 3 4 5 + 6|这扇窗，留了一整年。|1“封起来吗？”/3“等一下。”/8“回来了。”|1wood 2bird 4step 5wood 6wood 7bird 9wind
+530 z tree 鸟笼|_ 0 1 + 2 3 4 5 ! 6|风里还有别的线。|1“开了。”/3“飞吧。”|0bird 1gear 2lock 4bird 5leaf 6wind 7cloth 9heart
+531 h river 桥|_ 0 1 + 2 3 4 ? 5 6|父亲的桨，还有半截埋在泥里。|2“通了！”/7“船呢？”|0wave 1cloth 2bell 4wood 5wind 6drop 8wood 9wind
+532 h hills 小鹿|_ 0 1 ? 2 3 4 +g 5 6|地图上多了一弯小小的月亮。|1“照直走？”/3“先等它们。”/7“叫鹿角弯！”|1pen 2leaf 4step 5pen 6pen 8bird 9wind
+540 z courtyard 井|_ 0 1 2 + 3 4 ! 5 6|她喊了一声，井底也有人抬头。|1“又满了。”/4“谁在下面？”|0drop 1water 2gear 3cup 5wind 6heart 8gear 9water
+541 h desk 印章|_ 0 *纸施工图 1 2 3 ? 4 5 6|他把印泥擦了两遍。|1“最后一枚。”/6“这里以前有口井。”|0paper 1wood 3paper 4wood 5drop 7cloth 8heart 9wind
+542 z garden 井|_ 0 1 2 ? 3 4 5 +g 6|今晚有两个月亮，都没有湿。|2“慢一点。”/4“看见什么？”/8“天。”|0bird 1gear 2cup 3cloth 5water 6chime 7drop 9wind

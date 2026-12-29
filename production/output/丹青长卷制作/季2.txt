@@ -1,0 +1,27 @@
+100 z class 格|_ 0 ? 1 =m 2 3 - 4 5|今天的风，只吹到格子边。|1“人，先撇。”/4“再来一次。”|1pen 3pen 5paper 6cloth 8pen 9wind
+101 h courtyard 旗|_ 0 +f 1 :fh 2 % 3 - 4|他记得的，是那双肩膀。|2“第一名！”/5“各就各位。”|0step 1run 3wood 5bell 6run 7heart 9wind
+102 z board 格|_ 0 ? 1 =m 2 3 + 4 5|窗外，刚好还有一张纸。|2“还差一截。”/4“等一下。”|1pen 3pen 5paper 6paper 8pen 9bird
+110 z board 路|_ 0 ? 1 .底片 =m 2 3 - 4|第三条路上，桂花开了。|3“都能到家。”/5“看这里。”|1pen 3pen 6paper 7wood 9bird
+111 h room 全家福|.全家福 :fh 0 .奖状 1 + 2 3 - 4|墙还是那面墙。|1“再靠近一点。”/5“还有一张。”|0flash 2paper 4wood 6paper 7paper 9heart
+112 z board 路|_ 0 + 1 +park/2 street/3 garden/4 :zm 5 6|一条近，一条香，还有一条……|1“这条路只走一百步。”/4“那棵树，要开花了。”/6“它每天在这儿。”|1pen 3pen 4leaf 5step 6bird 9bell
+120 z class 泥人|.泥人 @ 0 + 1 ?m 2 3 - 4|窗台上，坐着同一个人。|1“这个会飞。”/5“看老师的。”|2wood 4cloth 6knock 7wood 9bell
+121 h courtyard 银牌|_ 0 .银牌 = 1 2 ? 3 - 4|背面的字，他一个人认得。|1“差一点儿。”/4“你的，借我看看。”|1bell 2chime 4cup 5chime 7cloth 9cloth
+122 z board 泥人|_ @ 0 + 1 :zg 2 3 +s 4|开会的时候，谁也没坐直。|1“它叫歪歪。”/5“这个呢？”/8“它还没睡醒。”|2wood 4cloth 6knock 7pen 9bell
+130 z class 卷|.卷 0 + 1 room/2 room/+m room/3 room/4 room/? room/5|纸响了一声，她才敢抬头。|1“满分。”/5“快来。”|1pen 3paper 4step 6paper 7paper 9cloth
+131 h courtyard 拳|_ 0 ? 1 2 + 3 4 ! 5|放学的路忽然宽了。|1“就这样。”/5“看我学得像吗？”|1step 3cloth 4boom 6wood 7step 9step
+132 h clock 齿轮|_ .钟 :fh 0 1 2 ? 3 + 4|每一颗，都有睡觉的地方。|2“先铺上。”/6“它怎么慢了？”|1tick 3cloth 4gear 5gear 7tick 9tick
+140 z class 榜|_ 0 :zg 1 ? 2 3 4 - 5|最后一道题，她又算了一遍。|2“一起走吗？”/4“她……又上去了？”|1paper 3wood 5pen 6pen 7heart 9bell
+141 h class 椅|.椅 0 + 1 2 = 3 4 ? 5|放学以后，还有谁坐这儿。|1“我来搬。”/3“放中间！”|1wood 3step 4wood 6bell 7step 9wind
+142 h +river 船|_ 0 1 + 2 3 ? 4 :hb 5|这一次，船头朝回转了。|2“到岸啦！”/6“还差一个。”|1paper 2water 4wave 5water 7wood 9water
+150 z class 红花|.红花 0 + 1 =m school/2 school/3 school/? school/4 school/5|那一刻，她先回了头。|1“真棒。”/4“今天发完了。”|1paper 3pen 5wind 6leaf 8step 9wind
+151 h lane 影|_ 0 % 1 2 + 3 4 = 5|他的影子，一下午都没跟上。|1“快点儿！”/5“来了！”|1step 3run 4step 6step 7step 9wind
+152 z class 椅|_ 0 1 ?g 2 3 + 4 :zg 5|半尺，刚好是一个人的位置。|1“满了。”/3“我站着吧。”/6“等等。”|1bell 2step 4wood 5wood 7step 9pen
+160 z class 课桌|_ 0 &zg 1 =m 2 3 - 4 5|半尺，隔开了同一扇窗。|2“我明天请假。”/4“往这边点。”|1pen 3bell 5wood 6wood 8paper 9wind
+161 h families 钟|.钟 0 ? 1 + 2 3 =f 4 5|地上，还躺着最后一颗。|2“原来是它。”/7“扫干净。”|0tick 1gear 3gear 5tick 6door 8cloth 9gear
+162 h bed 齿轮|.齿轮 0 @ 1 + 2 3 +s 4 5|那一晚，故事多翻了三页。|2“灯丝接在这儿。”/7“再亮一会儿。”|1gear 3lock 5wood 6chime 8paper 9paper
+170 z class 手|_ 0 ? 1 2 3 ! 4 5 6|她望了一圈，忘了刚才的问题。|1“还有谁？”/6“我……”|1bell 3cloth 4cloth 5heart 7cloth 8cloth 9wind
+171 h families 盒|.盒 0 =f 1 2 bed/3 bed/?s bed/4 bed/5 bed/6|停电那天，姐姐记得它的名字。|2“没用的。”/6“你那盏灯呢？”|1gear 3door 4boom 5lock 7step 8chime 9paper
+172 z school 树|_ 0 ? 1 2 3 4 + 5 6|一夜过后，树有了三条新腿。|2“风要来了。”/7“谁来过？”|0wind 1leaf 3wind 4wood 5wood 6wood 8bird 9wind
+180 z class 画|_ 0 1 ?g 2 3 ! 4 5 6|这一行，留得格外长。|2“还给我！”/6“看见了吗？”|1paper 2paper 4cloth 5paper 7pen 8paper 9bell
+181 h class 标签|_ 0 ?m 1 .标签 2 3 - 4 5|他把那张纸一点点揭起来。|2“又是你？”/7“还有？”|1paper 3wood 5paper 6paper 8paper 9paper
+182 z school 风筝|_ 0 ? 1 2 +m +hills/3 +hills/4 +hills/:zm +hills/5|下课铃，也放走了大人。|2“这边短了一点。”/5“把包给我。”|1bell 3wind 4paper 6step 7run 9wind
