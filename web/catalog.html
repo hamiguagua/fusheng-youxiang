@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>浮生有相 · 八季选片</title>
+  <style>/* CATALOG_STYLE */</style>
+</head>
+<body>
+  <header class="shell">
+    <div class="brand"><span class="seal" aria-hidden="true">浮<br>生</span><span>阿照与阿衡<span class="muted">　／　八季选片</span></span></div>
+    <div id="actions">
+      <button id="choose">打开本地影片</button>
+      <a class="repo" href="https://github.com/hamiguagua/fusheng-youxiang" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </header>
+  <input id="file" type="file" multiple accept="video/mp4,.mp4" hidden>
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">八季　<span> / </span>　216 集　<span> / </span>　竖屏动画</div>
+        <h1>浮生有相</h1>
+        <p>她接过那张纸。他又说了句“我来”。<br>如果重来一次，他们会怎么选？</p>
+        <div id="reels"></div>
+      </div>
+      <div id="triptych" aria-label="选看三段人生"></div>
+    </section>
+    <section class="browser" aria-label="筛选影片">
+      <div class="tools">
+        <nav aria-label="篇章" id="parts">
+          <button data-part="*" aria-pressed="true">全部</button>
+          <button data-part="A" aria-pressed="false">纸上身</button>
+          <button data-part="B" aria-pressed="false">一身轻重</button>
+          <button data-part="C" aria-pressed="false">恰逢春</button>
+        </nav>
+        <div class="pick">
+          <select aria-label="按季筛选" id="season"><option value="0">全八季</option></select>
+          <input id="search" type="search" aria-label="搜索片名、情节或动作" placeholder="搜片名、情节、动作…">
+        </div>
+      </div>
+      <div class="summary">
+        <span id="total" role="status"></span>
+        <button id="clear">重置</button>
+        <span id="loaded" role="status"></span>
+        <label id="localfilter" hidden><input type="checkbox" id="only"> 仅看本地</label>
+      </div>
+      <div id="grid"></div>
+    </section>
+    <details id="help">
+      <summary>如何下载和回看</summary>
+      <p>选择封面可读梗概、看回看时间并下载原片。每集是独立的 MP4，链接直达项目的 GitHub 发行版。下载后点“打开本地影片”，可以一次选入多个文件，建议保留原文件名。</p>
+      <p>选入的影片只在当前页面播放，不会上传。切换或关闭页面后需重新选入。回看可以跳到指定动作并循环播放。完整离线放映厅和制作资料见<a href="https://github.com/hamiguagua/fusheng-youxiang/releases/tag/v1.0.0" target="_blank" rel="noopener">发行页</a>。</p>
+    </details>
+  </main>
+  <footer class="shell">浮生有相　·　余照与梁衡　<span>1080 × 1920　／　60 帧每秒</span></footer>
+  <dialog id="detail" aria-labelledby="title">
+    <button id="dismiss" aria-label="关闭">×</button>
+    <div class="inside">
+      <div class="screen"><img alt="" id="art"><video id="film" controls playsinline hidden></video></div>
+      <section class="info">
+        <div id="meta" class="eyebrow"></div>
+        <h2 id="title"></h2>
+        <p id="synopsis"></p>
+        <div id="cue"></div>
+        <div id="controls">
+          <button id="jump">回看</button>
+          <button id="loop" aria-pressed="false">循环这段</button>
+          <button id="speed">半速</button>
+        </div>
+        <a id="get" class="primary" rel="noopener" target="_blank"></a>
+        <button id="open">选择已下载的影片</button>
+        <div class="code" id="filename"></div>
+        <p class="explain">本地文件只在此页面播放。关闭后可重新选入。</p>
+      </section>
+    </div>
+  </dialog>
+  <noscript>请用启用了 JavaScript 的浏览器打开这份选片页。</noscript>
+  <script>/* CATALOG_CODE */</script>
+</body>
+</html>

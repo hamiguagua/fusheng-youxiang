@@ -213,7 +213,7 @@ def choose(args, videos, packages):
     if args.artwork:
         extras.add("artwork")
     if args.viewer or args.all or args.complete:
-        extras.update(("viewer", "covers"))
+        extras.update(("viewer", "covers", "catalog"))
     if args.extras or args.complete:
         extras.update(p["id"] for p in packages)
     return ([p for p in packages if p["id"] in extras]
@@ -230,10 +230,10 @@ def main():
     ap.add_argument("--demo", action="store_true", help="《光》、先导片、两组原速对照")
     ap.add_argument("--trailer", action="store_true", help="60 秒先导片")
     ap.add_argument("--comparisons", action="store_true", help="两组原速对照")
-    ap.add_argument("--viewer", action="store_true", help="离线放映厅及所有封面")
+    ap.add_argument("--viewer", action="store_true", help="选片页、离线放映厅及所有封面")
     ap.add_argument("--artwork", action="store_true", help="渲染所需的原画和动作轨迹")
     ap.add_argument("--package", action="append", default=[], choices=[p["id"] for p in packages], help="指定资料包，可重复")
-    ap.add_argument("--extras", action="store_true", help="全部 8 个资料文件")
+    ap.add_argument("--extras", action="store_true", help="全部 9 个资料文件")
     ap.add_argument("--complete", action="store_true", help="全部正片、附片和资料")
     ap.add_argument("--from-dir", type=Path, help="使用已下载的英文文件名原件，不联网")
     ap.add_argument("--out", type=Path, default=ROOT / "screenings", help="影片及离线放映厅目录")

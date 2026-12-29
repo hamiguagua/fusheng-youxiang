@@ -85,5 +85,16 @@
     "size": 21415851,
     "sha256": "61ac3817e388c0bc5407cd9506259b2c42dbe9a1564e02f209549a614074d006",
     "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/series-guide.pdf"
+  },
+  {
+    "id": "catalog",
+    "asset": "catalog.zip",
+    "title": "八季选片与下载 · 搜索及本地回看",
+    "extract": "screenings",
+    "files": 1,
+    "size": 3133258,
+    "sha256": "46ad31eefee1a6bf07ff7bd4ff62d6e8db16434e0b0ac2429924a90478b9101b",
+    "unpacked": 4187066,
+    "url": "https://github.com/hamiguagua/fusheng-youxiang/releases/download/v1.0.0/catalog.zip"
   }
 ]
