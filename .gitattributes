@@ -4,3 +4,4 @@
 *.gz binary
 *.csv -text
 *.lrc -text
+*.webp binary

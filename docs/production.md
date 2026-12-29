@@ -30,6 +30,17 @@ python tools/download.py --artwork --package book-art --verify
 
 测试覆盖分季与篇章编号、216 个回看区间、封面映射、原画与动作轨迹的完整性、发行清单、源文件语法、断点续传、同名文件保护和解压路径。已修改的素材会与发行版校验值不同。
 
+## 重建仓库首页的无声预览
+
+三幅 WebP 分别截取《光》《第一名》《此生圆满》的回看段。时间点与 [分集索引](../data/episodes.csv) 对齐。脚本按每秒 60 帧读取原件，按原有顺序编码为循环预览，分别为 336、222 和 168 帧。
+
+```console
+python tools/download.py -e S04E04-A -e S02E01-B -e S08E09-C
+python tools/build_previews.py
+```
+
+输出在 `build/previews/`。需要改用其他放映目录时添加 `--screenings 目录`。只制作其中一段时可指定 `--episode S04E04-A`。
+
 ## 重建选片页
 
 使用仓库的 Python 环境，并安装 [requirements.txt](../requirements.txt) 里的 Pillow。下载放映厅资料获取经过校验的 216 张缩略图，然后执行下面两行。
